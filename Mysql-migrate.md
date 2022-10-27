@@ -3,7 +3,7 @@ php artisan migrate
 ![截圖 2022-09-16 下午2 20 39](https://user-images.githubusercontent.com/5226435/190570300-5443fd29-2626-4862-8451-206a04a41fd0.png)
 * Step 2. Find **laradock_mysql_1**
 * Step 3. Check Mysql connection
-* Step 4. Enter the container docker-compose exec workspace bash
+* Step 4. Enter the container `docker-compose exec workspace bash`
 * Step 5. Use command `php artisan make:migration **create_**xxx**_table**` create file
 * Step 6. Find **database/migrations/Date_create_xxx_table.php** and edit your file
 * Step 7. migrate your Mysql `php artisan migrate`
