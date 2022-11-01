@@ -374,3 +374,8 @@ CREATE TABLE IF NOT EXISTS `request_limiter` (
 
 ## After Install Doing
 * migrate your Mysql `php artisan migrate`
+
+## Create artisan and Run it
+* Step 1. `php artisan make:command TelegramBot`
+* Step 2. Check and edit app\Console\Command\TelegramBot.php
+* Step 3. Run TelegramBot.php protected $signature `php artisan TelegramBot:getUpDates`
