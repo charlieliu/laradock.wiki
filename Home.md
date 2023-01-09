@@ -24,3 +24,4 @@ References
 
 Other references
 * https://www.youtube.com/watch?v=3c-iBn73dDE
+* https://stackoverflow.com/questions/2411031/how-do-i-clone-into-a-non-empty-directory
