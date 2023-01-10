@@ -18,6 +18,13 @@ Let's setup docker and start coding :
 * Step 15. Open your browser `http://laravel.test/`
 * Step 16. Start coding
 
+Git clone
+* Step 1. git clone --no-checkout https://github.com/charlieliu/laradock.git www/www.tmp
+* Step 2. mv www/www.tmp/.git www/
+* Step 3. rmdir existing-dir/existing-dir.tmp
+* Step 4. cd www
+* Step 5. git reset --hard HEAD
+
 References
 * https://laradock.io/introduction/
 * https://blog.wu-boy.com/2019/12/setup-laravel-environment-in-15-minutes/
