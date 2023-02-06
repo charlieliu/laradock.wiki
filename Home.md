@@ -10,7 +10,7 @@ Let's setup docker and start coding :
 * Step 7. Copy your hosts setting `cp -r nginx/sites/laravel.conf.example nginx/sites/laravel.test.conf`
 * Step 8. Open your hosts setting `vim nginx/sites/laravel.test.conf`
 * Step 9. Edit your hosts setting **root /var/www/laravel/public** change to **root /var/www/public**
-* Step 10. Start docker service `docker-compose up -d nginx mysql phpmyadmin redis workspace`
+* Step 10. Start docker service `docker-compose up -d nginx mysql phpmyadmin redis workspace php-worker`
 * Step 11. Enter the container `docker-compose exec workspace bash`
 * Step 12. Download Laravel code `composer create-project laravel/laravel --prefer-dist .`
 * Step 13. Setup your OS hosts `vim /etc/hosts`
