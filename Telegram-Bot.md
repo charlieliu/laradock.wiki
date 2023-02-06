@@ -22,3 +22,21 @@
 * Step 2. `php artisan migrate`
 * Step 3. `php artisan make:job TelegramBotNewChatMembersEvent`
 * Step 4. Check and edit app\Jobs\TelegramBotNewChatMembersEvent.php
+
+## Set multiple worker
+* https://learnku.com/php/t/43015
+* Step 1. create config
+* Step 2. back to laradock
+* Step 3. docker-compose up -d php-worker
+* Step 4. check logs
+```
+[program:www-worker]
+process_name=%(program_name)s_%(process_num)02d
+command=php /var/www/artisan queue:work --sleep=3 --tries=3 --daemon
+autostart=true
+autorestart=true
+numprocs=8
+user=laradock
+redirect_stderr=true
+stdout_logfile=/var/www/storage/logs/worker.log
+```
