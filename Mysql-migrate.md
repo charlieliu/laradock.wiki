@@ -9,5 +9,7 @@ php artisan migrate
 * Step 7. migrate your Mysql `php artisan migrate`
 * Step 8. Check Mysql DB
 * Step 9. Rollback your migration `php artisan migrate:rollback --step=1`
-* Step 10. Create your model and migration `php artisan make:model XXX --migration`
-* Step 11. Check files on **app/Models/xxx.php** and **database/migrations/Date_create_xxx_table.php**
+
+php artisan migrate and create model
+* Step 1. Create your model and migration `php artisan make:model XXX --migration`
+* Step 2. Check files on **app/Models/xxx.php** and **database/migrations/Date_create_xxx_table.php**
